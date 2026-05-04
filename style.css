@@ -1,0 +1,101 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    background-color: #ededed;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    min-height: 100vh;
+    padding: 20px;
+}
+
+.contenedor-principal {
+    background-color: #55a65a; 
+    width: 1000px; 
+    height: 600px;
+    display: flex;
+    justify-content: space-around;
+    align-items: center;
+    padding: 50px;
+    border-radius: 5px;
+    box-shadow: 0 10px 30px rgba(0,0,0,0.2);
+}
+
+.tarjeta-hechizo {
+    flex: 1;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.cuadro-azul {
+    background-color: #747474; 
+    width: 400px;
+    height: 300px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    padding: 20px;
+    box-shadow: 0 4px 15px rgba(0,0,0,0.15);
+}
+
+.cuadro-blanco {
+    background-color: white;
+    width: 320px;
+    height: 220px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    padding: 20px;
+}
+
+.tarjeta-hechizo h2 {
+    color: #1a472a; 
+    font-size: 2.2rem;
+    text-align: center;
+    font-weight: bold;
+}
+
+.tarjeta-descripcion {
+    flex: 1;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.cuadro-blanco-desc {
+    position: relative; 
+    background-color: white;
+    width: 380px;
+    height: 500px; 
+    padding: 60px 30px 30px 30px; 
+    box-shadow: 0 4px 15px rgba(0,0,0,0.15);
+}
+
+.flor-flotante {
+    position: absolute; 
+    top: -25px; 
+    left: 50%;
+    transform: translateX(-50%); 
+    max-height: 100px; 
+    z-index: 10;
+}
+
+.cuadro-blanco-desc h3 {
+    color: #1a472a; 
+    font-size: 1.8rem;
+    text-align: center;
+    margin-bottom: 25px;
+}
+
+.descripcion {
+    font-size: 1rem;
+    line-height: 1.6;
+    color: #444;
+    text-align: justify;
+}
